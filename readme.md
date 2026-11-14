@@ -34,6 +34,7 @@ Deletes a task by ID.
 - Create a .env file in the root directory and add the following:  
   - PORT=3000
   - DATABASE_URI=mongodb+srv://<username>:<password>@<cluster-url>/todo-app
+- Replace the URI placeholders with your MongoDB credentials and cluster address; the value must begin with `mongodb://` or `mongodb+srv://`. Do not include the angle brackets.
 - Ensure the Firebase service account JSON file is in the root directory and update the path in src/configs/firebaseConfig.js if necessary.  
 - Start the development server:  
   `npm start`

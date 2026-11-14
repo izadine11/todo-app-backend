@@ -6,7 +6,7 @@ import cors from "cors";
 
 dotenv.config({ path: '.env' });
 
-mongoose.connect(`${process.env.DATABASE_URI}`);
+mongoose.connect(`${process.env.MONGODB_URI}`);
 
 const app = express();
 const port = process.env.PORT || 4000;
