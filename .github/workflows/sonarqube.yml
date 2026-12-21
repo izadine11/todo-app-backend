@@ -44,10 +44,9 @@ jobs:
       - name: Analyze with SonarQube
         uses: actions/checkout@v4
         with:
-            fetch-depth: 0
-      - uses: SonarSource/sonarqube-scan-action@v5
-    env:
-      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-      SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
-      with:
-        args:-Dsonar.projectKey=todooM
+          fetch-depth: 0
+      - name: Run SonarScanner
+        uses: SonarSource/sonarqube-scan-action@v5
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
